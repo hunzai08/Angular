@@ -1,0 +1,64 @@
+<app-header></app-header>
+<app-navbar></app-navbar>
+
+<h2>Student List</h2>
+
+
+<div class="container-fluid">
+  <div class="table-responsive">
+    <table class="table table-primary">
+      <thead>
+        <tr>
+          <th scope="col">ID</th>
+          <th scope="col">NAME</th>
+          <th scope="col">COURSE</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr *ngFor="let s of students">
+          <td>{{s.id}}</td>
+          <td>{{ s.name }}</td>
+          <td>{{ s.course }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<h2>Teacher List</h2>
+
+<div class="container-fluid">
+  <div class="table-responsive">
+    <table class="table table-primary">
+      <thead>
+        <tr>
+          <th scope="col">ID</th>
+          <th scope="col">NAME</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr *ngFor="let s of teachers">
+          <td>{{s.id}}</td>
+          <td>{{ s.Name }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- <ul>
+  <li *ngFor="let s of students">
+    {{ s.id }} - {{ s.name }} ({{ s.course }})
+  </li>
+</ul> -->
+<!-- 
+<h2>Teacher List</h2>
+<ul>
+  <li *ngFor="let t of teachers">
+    {{ t.id }} - {{ t.Name }}
+  </li>
+</ul> -->
+
+<app-footer></app-footer>
