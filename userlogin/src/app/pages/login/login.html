@@ -1,0 +1,6 @@
+<h2>Login Form</h2>
+<input [(ngModel)]="name" placeholder="Enter Username">
+<input [(ngModel)]="pass" placeholder="Enter Password">
+<button (click)="login()">Login</button>
+
+<p *ngif="error">{{error}}</p>

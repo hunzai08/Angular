@@ -1,0 +1,44 @@
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* replaces the | separators */
+  padding: 15px 20px;
+  background: linear-gradient(90deg, #1e293b, #0f172a);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Underline animation */
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Active link (Angular adds this class automatically if configured) */
+nav a.active {
+  color: #38bdf8;
+}
